@@ -342,11 +342,17 @@
           "updated_at": "2026-12-24T09:42:38.503848Z",
           "scheduled_for": "08/01/2027 a las 20:30 (CET)",
           "youtube_url": "https://youtu.be/rN1Rugc-ay8"
+        },
+        "5": {
+          "file": "preview_h9_cap_5.mp4",
+          "updated_at": "2026-12-25T09:27:59.292953Z",
+          "scheduled_for": "10/01/2027 a las 20:30 (CET)",
+          "youtube_url": "https://youtu.be/HlsTZmIWcMM"
         }
       }
     }
   },
   "last_story": "h9",
-  "last_chapter": "4",
-  "last_updated": "2026-12-24T09:42:38.503861Z"
+  "last_chapter": "5",
+  "last_updated": "2026-12-25T09:27:59.292964Z"
 }
