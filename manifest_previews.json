@@ -348,11 +348,29 @@
           "updated_at": "2026-12-25T09:27:59.292953Z",
           "scheduled_for": "10/01/2027 a las 20:30 (CET)",
           "youtube_url": "https://youtu.be/HlsTZmIWcMM"
+        },
+        "full": {
+          "file": "preview_h9_cap_full.mp4",
+          "updated_at": "2026-12-25T10:17:43.220734Z",
+          "scheduled_for": "10/01/2027 a las 20:30 (CET)",
+          "youtube_url": "https://youtu.be/4-d7WlUKasA"
+        }
+      }
+    },
+    "h10": {
+      "id": "h10",
+      "title": "VEGETA SE CONVIERTE EN DIOS DE LA DESTRUCCIÓN Y ARRASA UN UNIVERSO ENTERO",
+      "chapters": {
+        "1": {
+          "file": "preview_h10_cap_1.mp4",
+          "updated_at": "2026-12-26T09:26:00.740043Z",
+          "scheduled_for": "12/01/2027 a las 20:30 (CET)",
+          "youtube_url": "https://youtu.be/0PRUJMDZpCE"
         }
       }
     }
   },
-  "last_story": "h9",
-  "last_chapter": "5",
-  "last_updated": "2026-12-25T09:27:59.292964Z"
+  "last_story": "h10",
+  "last_chapter": "1",
+  "last_updated": "2026-12-26T09:26:00.740056Z"
 }
