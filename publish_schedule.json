@@ -3,8 +3,8 @@
   "timezone": "Europe/Madrid",
   "target_time": "20:30",
   "days_gap": 2,
-  "last_scheduled_iso": "2027-01-16T19:30:00Z",
-  "last_scheduled_local": "16/01/2027 a las 20:30 (CET)",
+  "last_scheduled_iso": "2027-01-18T19:30:00Z",
+  "last_scheduled_local": "18/01/2027 a las 20:30 (CET)",
   "scheduled_videos": [
     {
       "story_id": "h1",
@@ -491,6 +491,15 @@
       "publish_at_utc": "2027-01-16T19:30:00Z",
       "publish_at_local": "16/01/2027 a las 20:30 (CET)",
       "recorded_at": "2026-12-28T09:48:57Z"
+    },
+    {
+      "story_id": "h10",
+      "chapter": "4",
+      "title": "VEGETA SE CONVIERTE EN DIOS DE LA DESTRUCCIÓN Y ARRASA UN UNIVERSO ENTERO | Capítulo 4",
+      "video_id": "d15XmqDLy9c",
+      "publish_at_utc": "2027-01-18T19:30:00Z",
+      "publish_at_local": "18/01/2027 a las 20:30 (CET)",
+      "recorded_at": "2026-12-29T09:23:03Z"
     }
   ]
 }
