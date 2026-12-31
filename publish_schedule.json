@@ -3,8 +3,8 @@
   "timezone": "Europe/Madrid",
   "target_time": "20:30",
   "days_gap": 2,
-  "last_scheduled_iso": "2027-01-20T19:30:00Z",
-  "last_scheduled_local": "20/01/2027 a las 20:30 (CET)",
+  "last_scheduled_iso": "2027-01-22T19:30:00Z",
+  "last_scheduled_local": "22/01/2027 a las 20:30 (CET)",
   "scheduled_videos": [
     {
       "story_id": "h1",
@@ -509,6 +509,15 @@
       "publish_at_utc": "2027-01-20T19:30:00Z",
       "publish_at_local": "20/01/2027 a las 20:30 (CET)",
       "recorded_at": "2026-12-30T09:33:44Z"
+    },
+    {
+      "story_id": "h11",
+      "chapter": "1",
+      "title": "¿QHPS si GOKU NO HUBIERA REGRESADO DE LA PELEA CONTRA CELL Y VEGETA TUVIERA QUE LIDERAR A LOS GUERREROS Z? | Capítulo 1",
+      "video_id": "y6YgLwnDGpg",
+      "publish_at_utc": "2027-01-22T19:30:00Z",
+      "publish_at_local": "22/01/2027 a las 20:30 (CET)",
+      "recorded_at": "2026-12-31T09:30:52Z"
     }
   ]
 }

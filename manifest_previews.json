@@ -390,11 +390,29 @@
           "updated_at": "2026-12-30T09:36:22.032778Z",
           "scheduled_for": "20/01/2027 a las 20:30 (CET)",
           "youtube_url": "https://youtu.be/SftSbR73E6Q"
+        },
+        "full": {
+          "file": "preview_h10_cap_full.mp4",
+          "updated_at": "2026-12-30T10:27:44.400000Z",
+          "scheduled_for": "20/01/2027 a las 20:30 (CET)",
+          "youtube_url": "https://youtu.be/k-PfgTTvqxo"
+        }
+      }
+    },
+    "h11": {
+      "id": "h11",
+      "title": "¿QHPS si GOKU NO HUBIERA REGRESADO DE LA PELEA CONTRA CELL Y VEGETA TUVIERA QUE LIDERAR A LOS GUERREROS Z?",
+      "chapters": {
+        "1": {
+          "file": "preview_h11_cap_1.mp4",
+          "updated_at": "2026-12-31T09:33:51.353783Z",
+          "scheduled_for": "22/01/2027 a las 20:30 (CET)",
+          "youtube_url": "https://youtu.be/y6YgLwnDGpg"
         }
       }
     }
   },
-  "last_story": "h10",
-  "last_chapter": "5",
-  "last_updated": "2026-12-30T09:36:22.032792Z"
+  "last_story": "h11",
+  "last_chapter": "1",
+  "last_updated": "2026-12-31T09:33:51.353798Z"
 }
