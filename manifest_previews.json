@@ -414,11 +414,17 @@
           "updated_at": "2027-01-01T09:33:13.957971Z",
           "scheduled_for": "24/01/2027 a las 20:30 (CET)",
           "youtube_url": "https://youtu.be/gWdQQm7SIS4"
+        },
+        "3": {
+          "file": "preview_h11_cap_3.mp4",
+          "updated_at": "2027-01-02T09:33:06.366742Z",
+          "scheduled_for": "26/01/2027 a las 20:30 (CET)",
+          "youtube_url": "https://youtu.be/h6MBbfJGvuA"
         }
       }
     }
   },
   "last_story": "h11",
-  "last_chapter": "2",
-  "last_updated": "2027-01-01T09:33:13.957984Z"
+  "last_chapter": "3",
+  "last_updated": "2027-01-02T09:33:06.366756Z"
 }
